@@ -1,0 +1,1 @@
+# BMS_firmware_architecture_ft.FreeRTOS
